@@ -9,3 +9,5 @@ The username is **student**, password is **test**.
 [VM Setup](https://drive.google.com/file/d/1T74YRHnHrfG4GTVI1upt22J9iDDdjHvV/view?usp=sharing)
 
 [Lab1](https://drive.google.com/file/d/1ixyQLpBwFo8CJIwa7p3NFCiBTgrDdY9l/view?usp=sharing)
+
+[CA clients](https://controlssoftware.sns.ornl.gov/training/2019_USPAS/Presentations/18%20CA%20Clients.pdf)
