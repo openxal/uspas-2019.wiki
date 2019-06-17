@@ -6,6 +6,8 @@ The username is **student**, password is **test**.
 ## Monday
 [Introduction](https://drive.google.com/file/d/1yjQJTjYoouIGap-nInJWVqFz-zQvEO3C/view?usp=sharing)
 
+[Diagostics and Controls](https://drive.google.com/file/d/143kYDjX8uiKpfLf5YziAW2zo48cV3tJL/view?usp=sharing)
+
 [VM Setup](https://drive.google.com/file/d/1T74YRHnHrfG4GTVI1upt22J9iDDdjHvV/view?usp=sharing)
 
 [Lab1](https://drive.google.com/file/d/1ixyQLpBwFo8CJIwa7p3NFCiBTgrDdY9l/view?usp=sharing)
