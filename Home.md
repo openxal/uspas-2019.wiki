@@ -3,4 +3,9 @@
 Please follow instructions [PDF](https://drive.google.com/open?id=1g_jDO3GKLc0huBofULTVhKg_uY3Flz37), [PPT](https://drive.google.com/open?id=1xzVvlFc5R41iOSrM5GMUgv371guwDx7c) to install VM on your laptop.
 
 The username is **student**, password is **test**.
-## Day 1
+## Monday
+[Introduction](https://drive.google.com/file/d/1yjQJTjYoouIGap-nInJWVqFz-zQvEO3C/view?usp=sharing)
+
+[VM Setup](https://drive.google.com/file/d/1T74YRHnHrfG4GTVI1upt22J9iDDdjHvV/view?usp=sharing)
+
+[Lab1](https://drive.google.com/file/d/1ixyQLpBwFo8CJIwa7p3NFCiBTgrDdY9l/view?usp=sharing)
