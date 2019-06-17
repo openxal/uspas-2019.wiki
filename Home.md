@@ -13,3 +13,7 @@ The username is **student**, password is **test**.
 [Lab1](https://drive.google.com/file/d/1ixyQLpBwFo8CJIwa7p3NFCiBTgrDdY9l/view?usp=sharing)
 
 [CA clients](https://controlssoftware.sns.ornl.gov/training/2019_USPAS/Presentations/18%20CA%20Clients.pdf)
+### Homework for Monday
+
+[Homework 1](https://drive.google.com/file/d/1ndcwUPZbxoqjLiuuPQbs2nGPxhKUyenE/view?usp=sharing)
+[Homework 2](https://drive.google.com/file/d/11VPMEYxdOg2ze9lw4R_l4tmqtHaf7tcZ/view?usp=sharing)
