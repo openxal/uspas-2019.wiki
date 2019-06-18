@@ -17,3 +17,12 @@ The username is **student**, password is **test**.
 
 [Homework 1](https://drive.google.com/file/d/1ndcwUPZbxoqjLiuuPQbs2nGPxhKUyenE/view?usp=sharing)
 [Homework 2](https://drive.google.com/file/d/11VPMEYxdOg2ze9lw4R_l4tmqtHaf7tcZ/view?usp=sharing)
+
+## Tuesday
+[XAL primer](https://drive.google.com/file/d/13ixSpl2-Vw5pCq6gxYf6DIMP-sZbmyi6/view?usp=sharing)
+
+[Solver intro](https://drive.google.com/file/d/1hud9cJh12mB5rEzGhBCeiBydQAUX_3xP/view?usp=sharing)
+
+[Solver](https://drive.google.com/file/d/1rzJ9Rq2YchREaOk0qyN5SWZbw3qbvW18/view?usp=sharing)
+
+[Transverse Dynamics](https://drive.google.com/file/d/12nBHLDbgohD8bWNfmuzcpxdcaFl-Jq0J/view?usp=sharing)
