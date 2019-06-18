@@ -30,5 +30,5 @@ The username is **student**, password is **test**.
 ### Optimization mini-lab
 * run **sync-uspas.sh** to download the optimization script solver_example.py
 * copy it from _Practice/Tuesday_ _to MyWork_
-* run it with python
+* run it with jython
 * change optimization algorithm and see if it affects the outcome
