@@ -26,3 +26,9 @@ The username is **student**, password is **test**.
 [Solver](https://drive.google.com/file/d/1rzJ9Rq2YchREaOk0qyN5SWZbw3qbvW18/view?usp=sharing)
 
 [Transverse Dynamics](https://drive.google.com/file/d/12nBHLDbgohD8bWNfmuzcpxdcaFl-Jq0J/view?usp=sharing)
+
+### Optimization mini-lab
+* run **sync-uspas.sh** to download the optimization script solver_example.py
+* copy it from _Practice/Tuesday_ _to MyWork_
+* run it with python
+* change optimization algorithm and see if it affects the outcome
