@@ -32,3 +32,6 @@ The username is **student**, password is **test**.
 * copy it from _Practice/Tuesday_ _to MyWork_
 * run it with jython
 * change optimization algorithm and see if it affects the outcome
+
+### Homework
+*Coming soon ...*
