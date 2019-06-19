@@ -35,3 +35,9 @@ The username is **student**, password is **test**.
 
 ### Homework
 [Problem 1,2](https://drive.google.com/file/d/1rs_4CkTrMj_Sg3kJwKsKV_fEVE2GhUNJ/view?usp=sharing) 
+
+Run **sync-uspas.sh** to download *Slit_Virtual_Accelerator.py* and a helper script *moveTo.sh*
+You have to launch *Slit_Virtual_Accelerator.py* and leave it running - it is your virtual accelerator with slit signals.
+
+If you want to move slit position 10.0
+**python moveTo.sh 10.0**
