@@ -40,4 +40,5 @@ Run **sync-uspas.sh** to download *Slit_Virtual_Accelerator.py* and a helper scr
 You have to launch *Slit_Virtual_Accelerator.py* and leave it running - it is your virtual accelerator with slit signals.
 
 If you want to move slit position 10.0
+
 **python moveTo.sh 10.0**
