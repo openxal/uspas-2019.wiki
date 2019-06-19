@@ -51,3 +51,6 @@ If you want to move slit position 10.0
 [Lecture 5-6](https://drive.google.com/file/d/1lzK6ylJ9gIYjgnQ-jdgYGM48xIpxbnMA/view?usp=sharing)
 
 [Lab](https://drive.google.com/file/d/1j8AdMd7LqeITcOwF2wBhx61h6Z-wLz0K/view?usp=sharing)
+
+### Homework
+[Problem 1](https://drive.google.com/file/d/1TE2Wga0n7cA2EYgVhGpDL4LFmW2fcxFZ/view?usp=sharing)
