@@ -34,4 +34,4 @@ The username is **student**, password is **test**.
 * change optimization algorithm and see if it affects the outcome
 
 ### Homework
-*Coming soon ...*
+[Problem 1,2](https://drive.google.com/file/d/1rs_4CkTrMj_Sg3kJwKsKV_fEVE2GhUNJ/view?usp=sharing) 
