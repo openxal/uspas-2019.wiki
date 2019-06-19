@@ -41,4 +41,4 @@ You have to launch *Slit_Virtual_Accelerator.py* and leave it running - it is yo
 
 If you want to move slit position 10.0
 
-**python moveTo.sh 10.0**
+**jython moveTo.sh 10.0**
