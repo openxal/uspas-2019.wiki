@@ -54,3 +54,7 @@ If you want to move slit position 10.0
 
 ### Homework
 [Problem 1](https://drive.google.com/file/d/1TE2Wga0n7cA2EYgVhGpDL4LFmW2fcxFZ/view?usp=sharing)
+
+## Thursday
+
+[Lecture] (https://drive.google.com/file/d/1C3loVQr1mc5MksuDxznKkItDXZx9LJ8P/view?usp=sharing)
