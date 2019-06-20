@@ -57,4 +57,4 @@ If you want to move slit position 10.0
 
 ## Thursday
 
-[Lecture] (https://drive.google.com/file/d/1C3loVQr1mc5MksuDxznKkItDXZx9LJ8P/view?usp=sharing)
+[Lecture](https://drive.google.com/file/d/1C3loVQr1mc5MksuDxznKkItDXZx9LJ8P/view?usp=sharing)
